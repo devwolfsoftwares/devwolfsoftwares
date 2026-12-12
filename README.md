@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./logo.png" alt="Logo da Dev Wolf" width="150">
+<img src="https://github.com/devwolfsoftwarws.png" alt="Logo da Dev Wolf" width="150">
 
 DEV WOLF
 Tecnologia acessível para quem faz o negócio crescer.
